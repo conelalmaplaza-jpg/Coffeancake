@@ -1,0 +1,90 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  background-image: url('../img/fondo.jpg');
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  color: #3e2f1c;
+  margin: 0;
+  padding: 0;
+  backdrop-filter: blur(3px);
+}
+
+header {
+  text-align: center;
+  background: rgba(245, 222, 179, 0.85);
+  padding: 30px 10px;
+  border-bottom: 3px solid #a67c52;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3em;
+  margin: 0;
+  color: #5b3b1a;
+}
+
+.subtitulo {
+  font-style: italic;
+  color: #7b5535;
+  font-size: 1.2em;
+}
+
+.menu {
+  background-color: rgba(255, 248, 240, 0.9);
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  border-bottom: 2px dashed #b88b5a;
+  color: #5b3b1a;
+  margin-top: 25px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 4px 0;
+  border-bottom: 1px dotted #d2b48c;
+}
+
+footer {
+  text-align: center;
+  background: rgba(245, 222, 179, 0.9);
+  padding: 15px;
+  font-size: 0.9em;
+  border-top: 2px solid #a67c52;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25d366;
+  border-radius: 50%;
+  padding: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+
+.whatsapp:hover {
+  transform: scale(1.1);
+}
+
+.whatsapp img {
+  width: 45px;
+  height: 45px;
+}
+
+@media (max-width: 768px) {
+  h1 { font-size: 2.2em; }
+  .menu { width: 90%; padding: 20px; }
+}
